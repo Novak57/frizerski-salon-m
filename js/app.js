@@ -150,26 +150,3 @@ lightbox.addEventListener("touchend", (event) => {
   touchX = null;
   if (Math.abs(dx) > 45) show(current + (dx < 0 ? 1 : -1));
 }, { passive: true });
-
-/* ---------- Hero preview switcher (ukloniti prije objave) ---------- */
-
-const hero = document.getElementById("pocetak");
-const heroButtons = [...document.querySelectorAll("[data-set-hero]")];
-const heroVariants = heroButtons.map((b) => b.dataset.setHero);
-
-const setHero = (variant) => {
-  if (!heroVariants.includes(variant)) variant = "b";
-  hero.dataset.hero = variant;
-  heroButtons.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.setHero === variant)));
-  try { localStorage.setItem("salon-hero-ab", variant); } catch {}
-  const url = new URL(window.location.href);
-  url.searchParams.set("hero", variant);
-  history.replaceState(null, "", url);
-};
-
-heroButtons.forEach((b) => b.addEventListener("click", () => setHero(b.dataset.setHero)));
-
-let savedHero = null;
-try { savedHero = localStorage.getItem("salon-hero-ab"); } catch {}
-setHero(new URLSearchParams(window.location.search).get("hero") || savedHero || "b");
-

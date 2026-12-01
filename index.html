@@ -21,7 +21,7 @@
       content="Šišanje, bojanje, balayage i njega na Tratinskoj 38 u Zagrebu. Termin WhatsAppom ili pozivom."
     />
     <meta property="og:url" content="https://frizerski-salon-m.com/" />
-    <meta property="og:image" content="https://frizerski-salon-m.com/img/og.jpg" />
+    <meta property="og:image" content="https://frizerski-salon-m.com/img/og.jpg?v=2" />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -32,7 +32,7 @@
       name="twitter:description"
       content="Šišanje, bojanje, balayage i njega na Tratinskoj 38 u Zagrebu. Termin WhatsAppom ili pozivom."
     />
-    <meta name="twitter:image" content="https://frizerski-salon-m.com/img/og.jpg" />
+    <meta name="twitter:image" content="https://frizerski-salon-m.com/img/og.jpg?v=2" />
     <meta name="theme-color" content="#111111" />
     <meta name="geo.region" content="HR-21" />
     <meta name="geo.placename" content="Zagreb" />
@@ -60,8 +60,8 @@
             "name": "Frizerski salon M",
             "url": "https://frizerski-salon-m.com/",
             "image": [
-              "https://frizerski-salon-m.com/img/og.jpg",
-              "https://frizerski-salon-m.com/img/hero-cinematic.webp",
+              "https://frizerski-salon-m.com/img/og.jpg?v=2",
+              "https://frizerski-salon-m.com/img/work-6.webp",
               "https://frizerski-salon-m.com/img/meet-arch.webp"
             ],
             "logo": "https://frizerski-salon-m.com/img/favicon-512.png",
@@ -91,14 +91,14 @@
         ]
       }
     </script>
-    <link rel="preload" as="image" href="img/hero-cinematic.webp?v=hd2" type="image/webp" fetchpriority="high" />
+    <link rel="preload" as="image" href="img/work-6.webp?v=opt1" type="image/webp" fetchpriority="high" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/styles.css?v=ab3" />
+    <link rel="stylesheet" href="css/styles.css?v=launch1" />
   </head>
   <body>
     <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -140,20 +140,7 @@
     </div>
 
     <main id="sadrzaj">
-      <section class="hero" id="pocetak" data-hero="b">
-        <div class="hero__media" aria-hidden="true">
-          <img
-            class="hero__bg"
-            src="img/hero-cinematic.webp?v=hd2"
-            alt=""
-            width="2560"
-            height="1440"
-            decoding="async"
-            fetchpriority="high"
-            loading="eager"
-          />
-        </div>
-        <div class="hero__veil" aria-hidden="true"></div>
+      <section class="hero" id="pocetak">
         <div class="hero__glow" aria-hidden="true"></div>
         <div class="hero__inner">
           <div class="hero__content">
@@ -168,8 +155,8 @@
           <div class="hero__marquee" aria-hidden="true">
             <div class="hero__col">
               <div class="hero__track">
-                <img src="img/work-6.webp?v=opt1" alt="" width="768" height="1024" loading="lazy" decoding="async" />
-                <img src="img/work-8.webp?v=opt1" alt="" width="768" height="1024" loading="lazy" decoding="async" />
+                <img src="img/work-6.webp?v=opt1" alt="" width="768" height="1024" loading="eager" fetchpriority="high" decoding="async" />
+                <img src="img/work-8.webp?v=opt1" alt="" width="768" height="1024" loading="eager" decoding="async" />
                 <img src="img/work-2.webp?v=opt1" alt="" width="825" height="1100" loading="lazy" decoding="async" />
                 <img src="img/work-6.webp?v=opt1" alt="" width="768" height="1024" loading="lazy" decoding="async" />
                 <img src="img/work-8.webp?v=opt1" alt="" width="768" height="1024" loading="lazy" decoding="async" />
@@ -181,8 +168,8 @@
             </div>
             <div class="hero__col hero__col--down">
               <div class="hero__track">
-                <img src="img/work-1.webp?v=opt1" alt="" width="825" height="1100" loading="lazy" decoding="async" />
-                <img src="img/work-4.webp?v=opt1" alt="" width="825" height="1100" loading="lazy" decoding="async" />
+                <img src="img/work-1.webp?v=opt1" alt="" width="825" height="1100" loading="eager" decoding="async" />
+                <img src="img/work-4.webp?v=opt1" alt="" width="825" height="1100" loading="eager" decoding="async" />
                 <img src="img/work-5.webp?v=opt1" alt="" width="767" height="1024" loading="lazy" decoding="async" />
                 <img src="img/work-1.webp?v=opt1" alt="" width="825" height="1100" loading="lazy" decoding="async" />
                 <img src="img/work-4.webp?v=opt1" alt="" width="825" height="1100" loading="lazy" decoding="async" />
@@ -710,12 +697,6 @@
       </div>
     </footer>
 
-    <!-- Hero preview switcher: ukloniti prije objave -->
-    <div class="hero-switch" role="group" aria-label="Verzija naslovnice">
-      <button type="button" data-set-hero="a" aria-pressed="false" title="Trenutna stranica">A</button>
-      <button type="button" data-set-hero="b" aria-pressed="true" title="Nova naslovnica s radovima">B</button>
-    </div>
-
     <dialog class="lightbox" id="lightbox" aria-label="Povećana fotografija">
       <button class="lightbox__close" type="button">Zatvori</button>
       <p class="lightbox__count" aria-live="polite"></p>
@@ -728,6 +709,6 @@
       </button>
     </dialog>
 
-    <script src="js/app.js?v=ab1"></script>
+    <script src="js/app.js?v=launch1"></script>
   </body>
 </html>
