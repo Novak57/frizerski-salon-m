@@ -1824,7 +1824,22 @@ textarea:focus-visible {
 
   .hero[data-hero="b"] .hero__inner {
     width: calc(100% - 2.4rem);
-    padding-bottom: clamp(2rem, 6vh, 3rem);
+    padding-bottom: clamp(1.4rem, 4vh, 2.2rem);
+  }
+
+  /* compact copy block so the photos get about half the screen */
+  .hero[data-hero="b"] .hero__name {
+    font-size: clamp(2.9rem, 12.5vw, 3.3rem);
+  }
+
+  .hero[data-hero="b"] .hero__motto {
+    margin-top: 0.7rem;
+    font-size: 1.05rem;
+  }
+
+  .hero[data-hero="b"] .hero__actions {
+    margin-top: 1.2rem;
+    gap: 0.35rem;
   }
 
   .hero[data-hero="b"] .hero__content {
@@ -1837,7 +1852,7 @@ textarea:focus-visible {
     left: 0;
     right: 0;
     width: auto;
-    height: calc(100svh - var(--header-h) - 20rem);
+    height: calc(100svh - var(--header-h) - 16.5rem);
     min-height: 12rem;
     padding-inline: 1.2rem;
     gap: 0.6rem;
@@ -1864,7 +1879,7 @@ textarea:focus-visible {
   }
 
   .hero[data-hero="b"] .hero__place {
-    margin-top: 0.9rem;
+    margin-top: 0.5rem;
     text-align: left;
   }
 
