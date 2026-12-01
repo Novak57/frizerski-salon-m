@@ -1889,12 +1889,6 @@ textarea:focus-visible {
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
 }
 
-.hero-switch__label {
-  padding: 0 0.55rem 0 0.7rem;
-  font-size: 0.8125rem;
-  color: var(--muted);
-}
-
 .hero-switch button {
   width: 2.5rem;
   height: 2.5rem;
