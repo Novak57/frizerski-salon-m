@@ -2,6 +2,7 @@
 <html lang="hr">
   <head>
     <meta charset="UTF-8" />
+    <script>document.documentElement.classList.add("js")</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>Frizerski salon M · Tratinska 38, Trešnjevka | Zagreb</title>
     <meta
@@ -32,7 +33,7 @@
       content="Šišanje, bojanje, balayage i njega na Tratinskoj 38 u Zagrebu. Termin WhatsAppom ili pozivom."
     />
     <meta name="twitter:image" content="https://frizerski-salon-m.com/img/og.jpg" />
-    <meta name="theme-color" content="#1a1a1a" />
+    <meta name="theme-color" content="#111111" />
     <meta name="geo.region" content="HR-21" />
     <meta name="geo.placename" content="Zagreb" />
     <link rel="icon" href="favicon.ico" sizes="any" />
@@ -90,16 +91,20 @@
         ]
       }
     </script>
-    <link rel="preload" as="image" href="img/hero-cinematic.webp?v=opt1" type="image/webp" fetchpriority="high" />
+    <link rel="preload" as="image" href="img/hero-cinematic.webp?v=hd2" type="image/webp" fetchpriority="high" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/styles.css?v=meet-fix3" />
+    <link rel="stylesheet" href="css/styles.css?v=ab1" />
   </head>
   <body>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.8l2.75 5.8 6.35.78-4.68 4.38 1.2 6.29L12 17l-5.62 3.05 1.2-6.29L2.9 9.38l6.35-.78z" /></symbol>
+      <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.87 9.87 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.02Zm-7.01 15.24h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.55-3.7 8.25-8.24 8.25Zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.10-.23-.17-.48-.29Z" /></symbol>
+    </svg>
     <header class="nav" id="nav">
       <a class="nav__brand" href="#pocetak">
         <span class="nav__mark" aria-hidden="true">M</span>
@@ -117,7 +122,7 @@
         <a href="#kontakt">Kontakt</a>
       </nav>
       <div class="nav__right">
-        <a class="nav__cta" href="https://wa.me/385919474951" target="_blank" rel="noopener noreferrer">Rezerviraj</a>
+        <a class="nav__cta" href="https://wa.me/385919474951?text=Bok%21%20%C5%BDelim%20rezervirati%20termin." target="_blank" rel="noopener noreferrer" aria-label="Rezerviraj termin na WhatsAppu"><svg class="btn__icon" width="16" height="16" aria-hidden="true"><use href="#i-wa"></use></svg><span>Rezerviraj</span></a>
         <button class="nav__toggle" type="button" aria-label="Otvori izbornik" aria-expanded="false">
           <span></span><span></span>
         </button>
@@ -131,32 +136,61 @@
       <a href="#recenzije">Recenzije</a>
       <a href="#pitanja">Pitanja</a>
       <a href="#kontakt">Kontakt</a>
-      <a class="nav__drawer-cta" href="https://wa.me/385919474951" target="_blank" rel="noopener noreferrer">Rezerviraj termin</a>
+      <a class="nav__drawer-cta" href="https://wa.me/385919474951?text=Bok%21%20%C5%BDelim%20rezervirati%20termin." target="_blank" rel="noopener noreferrer"><svg class="btn__icon" width="16" height="16" aria-hidden="true"><use href="#i-wa"></use></svg>Rezerviraj na WhatsAppu</a>
     </div>
 
     <main id="sadrzaj">
-      <section class="hero" id="pocetak">
+      <section class="hero" id="pocetak" data-hero="b">
         <div class="hero__media" aria-hidden="true">
           <img
             class="hero__bg"
-            src="img/hero-cinematic.webp?v=opt1"
+            src="img/hero-cinematic.webp?v=hd2"
             alt=""
-            width="1280"
-            height="720"
+            width="2560"
+            height="1440"
             decoding="async"
             fetchpriority="high"
             loading="eager"
           />
         </div>
         <div class="hero__veil" aria-hidden="true"></div>
+        <div class="hero__glow" aria-hidden="true"></div>
         <div class="hero__inner">
           <div class="hero__content">
-            <p class="hero__place">Tratinska 38 · Trešnjevka</p>
-            <h1 class="hero__name">Salon M</h1>
+            <h1 class="hero__name">Salon <em>M</em></h1>
             <p class="hero__motto">Ljepota temeljena na zdravoj kosi</p>
             <div class="hero__actions">
-              <a class="btn btn--gold" href="https://wa.me/385919474951" target="_blank" rel="noopener noreferrer">Rezerviraj termin</a>
+              <a class="btn btn--gold" href="https://wa.me/385919474951?text=Bok%21%20%C5%BDelim%20rezervirati%20termin." target="_blank" rel="noopener noreferrer"><svg class="btn__icon" width="16" height="16" aria-hidden="true"><use href="#i-wa"></use></svg>Rezerviraj na WhatsAppu</a>
               <a class="hero__ghost" href="#usluge">Pogledaj cjenik</a>
+            </div>
+            <p class="hero__place"><a href="#kontakt">Tratinska 38 · Trešnjevka, Zagreb</a></p>
+          </div>
+          <div class="hero__marquee" aria-hidden="true">
+            <div class="hero__col">
+              <div class="hero__track">
+                <img src="img/work-6.webp?v=opt1" alt="" width="768" height="1024" loading="lazy" decoding="async" />
+                <img src="img/work-8.webp?v=opt1" alt="" width="768" height="1024" loading="lazy" decoding="async" />
+                <img src="img/work-2.webp?v=opt1" alt="" width="825" height="1100" loading="lazy" decoding="async" />
+                <img src="img/work-6.webp?v=opt1" alt="" width="768" height="1024" loading="lazy" decoding="async" />
+                <img src="img/work-8.webp?v=opt1" alt="" width="768" height="1024" loading="lazy" decoding="async" />
+                <img src="img/work-2.webp?v=opt1" alt="" width="825" height="1100" loading="lazy" decoding="async" />
+                <img src="img/work-6.webp?v=opt1" alt="" width="768" height="1024" loading="lazy" decoding="async" />
+                <img src="img/work-8.webp?v=opt1" alt="" width="768" height="1024" loading="lazy" decoding="async" />
+                <img src="img/work-2.webp?v=opt1" alt="" width="825" height="1100" loading="lazy" decoding="async" />
+              </div>
+            </div>
+            <div class="hero__col hero__col--down">
+              <div class="hero__track">
+                <img src="img/work-1.webp?v=opt1" alt="" width="825" height="1100" loading="lazy" decoding="async" />
+                <img src="img/work-4.webp?v=opt1" alt="" width="825" height="1100" loading="lazy" decoding="async" />
+                <img src="img/work-5.webp?v=opt1" alt="" width="767" height="1024" loading="lazy" decoding="async" />
+                <img src="img/work-1.webp?v=opt1" alt="" width="825" height="1100" loading="lazy" decoding="async" />
+                <img src="img/work-4.webp?v=opt1" alt="" width="825" height="1100" loading="lazy" decoding="async" />
+                <img src="img/work-5.webp?v=opt1" alt="" width="767" height="1024" loading="lazy" decoding="async" />
+                <img src="img/work-1.webp?v=opt1" alt="" width="825" height="1100" loading="lazy" decoding="async" />
+                <img src="img/work-4.webp?v=opt1" alt="" width="825" height="1100" loading="lazy" decoding="async" />
+                <img src="img/work-5.webp?v=opt1" alt="" width="767" height="1024" loading="lazy" decoding="async" />
+              </div>
             </div>
           </div>
         </div>
@@ -178,13 +212,12 @@
 
           <div class="meet__intro">
             <div class="meet__title reveal">
-              <p class="eyebrow">Upoznaj mene</p>
               <h2>Jedna osoba, jedan salon i puno ljubavi prema kosi.</h2>
             </div>
             <div class="meet__copy reveal">
               <div class="meet__lead">
                 <p>
-                  Iza salona stojim ja - frizerka kojoj je cilj svakoj klijentici i
+                  Iza salona stojim ja – frizerka kojoj je cilj svakoj klijentici i
                   klijentu pružiti individualan pristup, kvalitetnu uslugu i osjećaj
                   da je došla na mjesto gdje se može opustiti i prepustiti stručnim
                   rukama.
@@ -198,7 +231,7 @@
                   Vjerujem da dobra frizura nije samo lijep izgled nakon izlaska iz
                   salona. Ona treba odgovarati tvom stilu, osobnosti i svakodnevnom
                   životu. Posebno volim raditi na promjenama boje, balayage tehnikama
-                  i njezi kose - najviše me veseli kada zajedno pronađemo frizuru i
+                  i njezi kose – najviše me veseli kada zajedno pronađemo frizuru i
                   boju u kojoj se ti osjećaš najbolje.
                 </p>
                 <p>
@@ -208,7 +241,7 @@
                 </p>
               </div>
               <p class="meet__close">Dođi kao klijentica, otiđi kao dio moje priče.</p>
-              <a class="btn btn--dark" href="https://wa.me/385919474951" target="_blank" rel="noopener noreferrer">Rezerviraj termin</a>
+              <a class="btn btn--dark" href="https://wa.me/385919474951?text=Bok%21%20%C5%BDelim%20rezervirati%20termin." target="_blank" rel="noopener noreferrer"><svg class="btn__icon" width="16" height="16" aria-hidden="true"><use href="#i-wa"></use></svg>Rezerviraj na WhatsAppu</a>
             </div>
           </div>
         </div>
@@ -217,12 +250,8 @@
       <section class="gallery" id="galerija">
         <div class="wrap">
           <header class="section-head reveal">
-            <p class="eyebrow">Radovi</p>
             <h2>Galerija</h2>
-            <p>
-              Frizure i boje iz salona. Klikni sliku za veći prikaz - više radova
-              je na Instagramu.
-            </p>
+            <p>Frizure i boje iz salona. Klikni sliku za veći prikaz.</p>
           </header>
           <div class="gallery__grid reveal">
             <button class="gallery__item" type="button" data-src="img/work-1.webp?v=opt1">
@@ -235,7 +264,7 @@
               <img src="img/work-3.webp?v=opt1" alt="Duga tamno smeđa kosa u mekim valovima" width="825" height="1100" loading="lazy" decoding="async" />
             </button>
             <button class="gallery__item" type="button" data-src="img/work-4.webp?v=opt1">
-              <img src="img/work-4.webp?v=opt1" alt="Plava kosa u volumenim valovima" width="825" height="1100" loading="lazy" decoding="async" />
+              <img src="img/work-4.webp?v=opt1" alt="Plava kosa u voluminoznim valovima" width="825" height="1100" loading="lazy" decoding="async" />
             </button>
             <button class="gallery__item" type="button" data-src="img/work-5.webp?v=opt1">
               <img src="img/work-5.webp?v=opt1" alt="Plava ravna kosa do ramena" width="767" height="1024" loading="lazy" decoding="async" />
@@ -262,10 +291,9 @@
       <section class="services" id="usluge">
         <div class="wrap">
         <header class="section-head reveal">
-          <p class="eyebrow">Usluge i cijenik</p>
-          <h2>Sve za tvoju kosu na jednom mjestu</h2>
+          <h2>Usluge i cjenik</h2>
           <p>
-            Svaka kosa je drugačija, zato svakoj usluzi pristupamo individualno.
+            Svaka kosa je drugačija, zato svakoj usluzi pristupam individualno.
             Prije svakog tretmana zajedno definiramo željeni rezultat i biramo
             ono što najbolje odgovara tvojoj kosi, stilu i svakodnevnim navikama.
           </p>
@@ -274,104 +302,121 @@
           <article class="service-card reveal">
             <h3>Šišanje i oblikovanje</h3>
             <p>Precizno šišanje prilagođeno obliku lica, tipu kose i željenom stilu.</p>
+            <p class="price-cols" aria-hidden="true"><span>Cijena</span><span>10. 9. 2026.</span></p>
             <ul>
-              <li><span>Žensko šišanje</span><strong>od 15 €</strong></li>
-              <li><span>Muško šišanje</span><strong>14 €</strong></li>
-              <li><span>Dječje šišanje</span><strong>12 €</strong></li>
-              <li><span>Pranje i feniranje</span><strong>od 15 €</strong></li>
-              <li><span>Oblikovanje frizure</span><strong>od 30 €</strong></li>
+              <li><span>Žensko šišanje</span><strong>od 15 €</strong><small><span class="sr-only">Sidrena cijena 10. 9. 2026.: </span>od 15 €</small></li>
+              <li><span>Muško šišanje</span><strong>14 €</strong><small><span class="sr-only">Sidrena cijena 10. 9. 2026.: </span>14 €</small></li>
+              <li><span>Dječje šišanje</span><strong>12 €</strong><small><span class="sr-only">Sidrena cijena 10. 9. 2026.: </span>12 €</small></li>
+              <li><span>Pranje i feniranje</span><strong>od 15 €</strong><small><span class="sr-only">Sidrena cijena 10. 9. 2026.: </span>od 15 €</small></li>
+              <li><span>Oblikovanje frizure</span><strong>od 30 €</strong><small><span class="sr-only">Sidrena cijena 10. 9. 2026.: </span>od 30 €</small></li>
             </ul>
           </article>
           <article class="service-card reveal">
             <h3>Bojanje kose</h3>
             <p>
               Od suptilne promjene do potpune transformacije. Tehnike i proizvode
-              biramo prema tvojoj kosi, uz očuvanje kvalitete.
+              biram prema tvojoj kosi, uz očuvanje kvalitete.
             </p>
+            <p class="price-cols" aria-hidden="true"><span>Cijena</span><span>10. 9. 2026.</span></p>
             <ul>
-              <li><span>Klasično bojanje</span><strong>od 30 €</strong></li>
-              <li><span>Bojanje izrasta</span><strong>od 18 €</strong></li>
-              <li><span>Preljev / toniranje</span><strong>od 15 €</strong></li>
-              <li><span>Promjena boje</span><strong>nakon konzultacija</strong></li>
-              <li><span>Korekcija boje</span><strong>nakon konzultacija</strong></li>
+              <li><span>Klasično bojanje</span><strong>od 30 €</strong><small><span class="sr-only">Sidrena cijena 10. 9. 2026.: </span>od 30 €</small></li>
+              <li><span>Bojanje izrasta</span><strong>od 18 €</strong><small><span class="sr-only">Sidrena cijena 10. 9. 2026.: </span>od 18 €</small></li>
+              <li><span>Preljev / toniranje</span><strong>od 15 €</strong><small><span class="sr-only">Sidrena cijena 10. 9. 2026.: </span>od 15 €</small></li>
+              <li class="is-text"><span>Promjena boje</span><strong>nakon konzultacija</strong><small class="sr-only">Sidrena cijena 10. 9. 2026.: nakon konzultacija</small></li>
+              <li class="is-text"><span>Korekcija boje</span><strong>nakon konzultacija</strong><small class="sr-only">Sidrena cijena 10. 9. 2026.: nakon konzultacija</small></li>
             </ul>
           </article>
           <article class="service-card reveal">
             <h3>Balayage i pramenovi</h3>
             <p>
               Za prirodan, dimenzionalan i dugotrajan izgled. Tehniku
-              prilagođavamo početnoj boji, kvaliteti kose i željenom rezultatu.
+              prilagođavam početnoj boji, kvaliteti kose i željenom rezultatu.
             </p>
+            <p class="price-cols" aria-hidden="true"><span>Cijena</span><span>10. 9. 2026.</span></p>
             <ul>
-              <li><span>Balayage</span><strong>od 70 €</strong></li>
-              <li><span>Pramenovi</span><strong>od 50 €</strong></li>
-              <li><span>Babylights</span><strong>od 70 €</strong></li>
-              <li><span>Face framing</span><strong>od 40 €</strong></li>
-              <li><span>Posvjetljivanje</span><strong>nakon konzultacija</strong></li>
+              <li><span>Balayage</span><strong>od 70 €</strong><small><span class="sr-only">Sidrena cijena 10. 9. 2026.: </span>od 70 €</small></li>
+              <li><span>Pramenovi</span><strong>od 50 €</strong><small><span class="sr-only">Sidrena cijena 10. 9. 2026.: </span>od 50 €</small></li>
+              <li><span>Babylights</span><strong>od 70 €</strong><small><span class="sr-only">Sidrena cijena 10. 9. 2026.: </span>od 70 €</small></li>
+              <li><span>Face framing</span><strong>od 40 €</strong><small><span class="sr-only">Sidrena cijena 10. 9. 2026.: </span>od 40 €</small></li>
+              <li class="is-text"><span>Posvjetljivanje</span><strong>nakon konzultacija</strong><small class="sr-only">Sidrena cijena 10. 9. 2026.: nakon konzultacija</small></li>
             </ul>
           </article>
           <article class="service-card reveal">
             <h3>Njega i obnova kose</h3>
             <p>Tretmani koji kosi vraćaju mekoću, sjaj i njegovan izgled.</p>
+            <p class="price-cols" aria-hidden="true"><span>Cijena</span><span>10. 9. 2026.</span></p>
             <ul>
-              <li><span>Njega i regeneracija</span><strong>od 20 €</strong></li>
-              <li><span>Hidratacija</span><strong>od 20 €</strong></li>
-              <li><span>Tretman vlasišta</span><strong>od 20 €</strong></li>
-              <li><span>Detox vlasišta</span><strong>od 20 €</strong></li>
-              <li><span>Intenzivna njega</span><strong>od 30 €</strong></li>
-              <li><span>Botox za kosu</span><strong>od 45 €</strong></li>
-              <li><span>Keratinsko ravnanje</span><strong>od 90 €</strong></li>
-              <li><span>Njega nakon kemijskih tretmana</span><strong>po dogovoru</strong></li>
+              <li><span>Njega i regeneracija</span><strong>od 20 €</strong><small><span class="sr-only">Sidrena cijena 10. 9. 2026.: </span>od 20 €</small></li>
+              <li><span>Hidratacija</span><strong>od 20 €</strong><small><span class="sr-only">Sidrena cijena 10. 9. 2026.: </span>od 20 €</small></li>
+              <li><span>Tretman vlasišta</span><strong>od 20 €</strong><small><span class="sr-only">Sidrena cijena 10. 9. 2026.: </span>od 20 €</small></li>
+              <li><span>Detox vlasišta</span><strong>od 20 €</strong><small><span class="sr-only">Sidrena cijena 10. 9. 2026.: </span>od 20 €</small></li>
+              <li><span>Intenzivna njega</span><strong>od 30 €</strong><small><span class="sr-only">Sidrena cijena 10. 9. 2026.: </span>od 30 €</small></li>
+              <li><span>Botox za kosu</span><strong>od 45 €</strong><small><span class="sr-only">Sidrena cijena 10. 9. 2026.: </span>od 45 €</small></li>
+              <li><span>Keratinsko ravnanje</span><strong>od 90 €</strong><small><span class="sr-only">Sidrena cijena 10. 9. 2026.: </span>od 90 €</small></li>
+              <li class="is-text"><span>Njega nakon kemijskih tretmana</span><strong>po dogovoru</strong><small class="sr-only">Sidrena cijena 10. 9. 2026.: po dogovoru</small></li>
             </ul>
           </article>
           <article class="service-card reveal">
             <h3>Posebne prigode</h3>
             <p>Frizure za trenutke u kojima želiš izgledati posebno.</p>
+            <p class="price-cols" aria-hidden="true"><span>Cijena</span><span>10. 9. 2026.</span></p>
             <ul>
-              <li><span>Valovi</span><strong>od 15 €</strong></li>
-              <li><span>Svečana frizura</span><strong>od 30 €</strong></li>
-              <li><span>Podizanje kose</span><strong>od 30 €</strong></li>
-              <li><span>Frizure za vjenčanja</span><strong>od 30 €</strong></li>
+              <li><span>Valovi</span><strong>od 15 €</strong><small><span class="sr-only">Sidrena cijena 10. 9. 2026.: </span>od 15 €</small></li>
+              <li><span>Svečana frizura</span><strong>od 30 €</strong><small><span class="sr-only">Sidrena cijena 10. 9. 2026.: </span>od 30 €</small></li>
+              <li><span>Podizanje kose</span><strong>od 30 €</strong><small><span class="sr-only">Sidrena cijena 10. 9. 2026.: </span>od 30 €</small></li>
+              <li><span>Frizure za vjenčanja</span><strong>od 30 €</strong><small><span class="sr-only">Sidrena cijena 10. 9. 2026.: </span>od 30 €</small></li>
             </ul>
           </article>
           <article class="service-card reveal">
             <h3>Threading i obrve</h3>
             <p>Precizno oblikovanje koncem i bojanje obrva i trepavica.</p>
+            <p class="price-cols" aria-hidden="true"><span>Cijena</span><span>10. 9. 2026.</span></p>
             <ul>
-              <li><span>Threading cijelog lica</span><strong>20 €</strong></li>
-              <li><span>Threading obrva</span><strong>10 €</strong></li>
-              <li><span>Threading brade</span><strong>7 €</strong></li>
-              <li><span>Threading nausnica</span><strong>8 €</strong></li>
-              <li><span>Bojanje obrva i trepavica</span><strong>5 €</strong></li>
+              <li><span>Threading cijelog lica</span><strong>20 €</strong><small><span class="sr-only">Sidrena cijena 10. 9. 2026.: </span>20 €</small></li>
+              <li><span>Threading obrva</span><strong>10 €</strong><small><span class="sr-only">Sidrena cijena 10. 9. 2026.: </span>10 €</small></li>
+              <li><span>Threading brade</span><strong>7 €</strong><small><span class="sr-only">Sidrena cijena 10. 9. 2026.: </span>7 €</small></li>
+              <li><span>Threading nausnica</span><strong>8 €</strong><small><span class="sr-only">Sidrena cijena 10. 9. 2026.: </span>8 €</small></li>
+              <li><span>Bojanje obrva i trepavica</span><strong>5 €</strong><small><span class="sr-only">Sidrena cijena 10. 9. 2026.: </span>5 €</small></li>
             </ul>
           </article>
         </div>
-        <p class="services__note reveal">
-          Svaka cijena je za sebe - na nju se dodaje ostatak usluge ako se radi
-          kombinacija. Iznos može ovisiti o dužini, gustoći i stanju kose te
-          količini utrošenog materijala. Za zahtjevnije promjene i korekcije
-          boje cijena se određuje nakon konzultacija.
-        </p>
-        <p class="services__note reveal">
-          Nisi sigurna što odabrati? Javi se - rado ćemo zajedno pronaći
-          najbolju opciju za tvoju kosu.
-        </p>
+        <div class="services__note reveal">
+          <p>
+            Svaka cijena je za sebe – na nju se dodaje ostatak usluge ako se radi
+            kombinacija. Iznos može ovisiti o dužini, gustoći i stanju kose te
+            količini utrošenog materijala. Za zahtjevnije promjene i korekcije
+            boje cijena se određuje nakon konzultacija.
+          </p>
+          <p class="services__legal">
+            Sitnije otisnuta cijena desno je sidrena cijena – redovna cijena iste usluge
+            na dan 10. 9. 2026. Sve cijene su u eurima.
+          </p>
+          <p class="services__files">
+            Cjenik za preuzimanje:
+            <a href="cjenik/cjenik-frizerski-salon-m.xlsx" download>Excel (.xlsx)</a>
+            <span aria-hidden="true">·</span>
+            <a href="cjenik/cjenik-frizerski-salon-m.csv" download>CSV</a>
+          </p>
+        </div>
+        <div class="services__ask reveal">
+          <p>Ne znaš što odabrati? Javi se – zajedno ćemo pronaći najbolju opciju za tvoju kosu.</p>
+          <a class="btn btn--gold" href="https://wa.me/385919474951?text=Bok%21%20%C5%BDelim%20rezervirati%20termin." target="_blank" rel="noopener noreferrer"><svg class="btn__icon" width="16" height="16" aria-hidden="true"><use href="#i-wa"></use></svg>Pitaj na WhatsAppu</a>
+        </div>
         </div>
       </section>
 
       <section class="reviews" id="recenzije">
         <div class="wrap">
         <header class="section-head reveal">
-          <p class="eyebrow">Recenzije</p>
           <h2>Što kažu klijenti</h2>
           <p>
-            Prave Google recenzije. Salon je otvoren u listopadu 2025. - ostavi
-            svoju, znači nam.
+            Prave Google recenzije. Salon je otvoren u listopadu 2025. – ostavi
+            svoju, puno mi znači.
           </p>
         </header>
         <div class="reviews__grid">
           <figure class="quote reveal">
-            <div class="quote__stars" aria-label="5 od 5 zvjezdica">★★★★★</div>
+            <div class="quote__stars" role="img" aria-label="5 od 5 zvjezdica"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><use href="#i-star"></use></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><use href="#i-star"></use></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><use href="#i-star"></use></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><use href="#i-star"></use></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><use href="#i-star"></use></svg></div>
             <blockquote>
               <p>
                 Jedno jako ugodno i kvalitetno šišanje. Frizerka je mlada
@@ -385,7 +430,7 @@
             </figcaption>
           </figure>
           <figure class="quote reveal">
-            <div class="quote__stars" aria-label="5 od 5 zvjezdica">★★★★★</div>
+            <div class="quote__stars" role="img" aria-label="5 od 5 zvjezdica"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><use href="#i-star"></use></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><use href="#i-star"></use></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><use href="#i-star"></use></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><use href="#i-star"></use></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><use href="#i-star"></use></svg></div>
             <blockquote>
               <p>
                 Sve pohvale. Jako cijenim kad frizerka zaista sluša što hoću, i
@@ -399,7 +444,7 @@
             </figcaption>
           </figure>
           <figure class="quote reveal">
-            <div class="quote__stars" aria-label="5 od 5 zvjezdica">★★★★★</div>
+            <div class="quote__stars" role="img" aria-label="5 od 5 zvjezdica"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><use href="#i-star"></use></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><use href="#i-star"></use></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><use href="#i-star"></use></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><use href="#i-star"></use></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><use href="#i-star"></use></svg></div>
             <blockquote>
               <p>
                 Slatki mali salon u srcu Trešnjevke. Vlasnica je vrlo ljubazna
@@ -414,7 +459,7 @@
             </figcaption>
           </figure>
           <figure class="quote reveal">
-            <div class="quote__stars" aria-label="5 od 5 zvjezdica">★★★★★</div>
+            <div class="quote__stars" role="img" aria-label="5 od 5 zvjezdica"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><use href="#i-star"></use></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><use href="#i-star"></use></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><use href="#i-star"></use></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><use href="#i-star"></use></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><use href="#i-star"></use></svg></div>
             <blockquote>
               <p>
                 Frizura za svadbu prekrasno napravljena, izdrzala je cijeli dan
@@ -442,13 +487,12 @@
       <section class="faq" id="pitanja">
         <div class="wrap">
         <header class="section-head reveal">
-          <p class="eyebrow">Pitanja</p>
           <h2>Najčešća pitanja</h2>
         </header>
         <div class="faq__list">
           <details class="reveal">
             <summary>Trebam li rezervirati termin?</summary>
-            <p>Da. Termin je najbolje rezervirati unaprijed kako bismo mogli osigurati vrijeme koje vam najviše odgovara.</p>
+            <p>Da. Termin je najbolje rezervirati unaprijed kako bih ti mogla osigurati vrijeme koje ti najviše odgovara.</p>
           </details>
           <details class="reveal">
             <summary>Kako mogu rezervirati termin?</summary>
@@ -468,7 +512,7 @@
           </details>
           <details class="reveal">
             <summary>Koliko košta bojanje ili balayage?</summary>
-            <p>Cijene su navedene uz <a href="#usluge">usluge</a>. Kod zahtjevnijih usluga cijena može ovisiti o dužini, gustoći i stanju kose te količini potrebnog materijala.</p>
+            <p>Sve cijene su u <a href="#usluge">cjeniku</a>. Kod zahtjevnijih usluga konačna cijena ovisi o dužini, gustoći i stanju kose te količini materijala – javi se porukom i rado ću ti reći okvirnu cijenu.</p>
           </details>
           <details class="reveal">
             <summary>Trebam li oprati kosu prije dolaska?</summary>
@@ -476,17 +520,19 @@
           </details>
           <details class="reveal">
             <summary>Mogu li promijeniti ili otkazati termin?</summary>
-            <p>Naravno. Molim te da o promjeni ili otkazivanju obavijestiš 24 sata prije, kako bismo termin mogli ponuditi drugom klijentu.</p>
+            <p>Naravno. Molim te da o promjeni ili otkazivanju obavijestiš barem 24 sata prije – tada je otkazivanje besplatno, a termin mogu ponuditi nekom drugom.</p>
           </details>
           <details class="reveal">
             <summary>Što ako ne otkažem termin ili kasnim?</summary>
             <p>
-              Kašnjenje do 10 minuta se tolerira. Nakon toga, ako raspored ne
-              dopušta, nećemo moći primiti klijenta. Termin je potrebno otkazati
-              24 sata ranije, u suprotnom se plaća propušteni termin u cijelosti.
-              Ako se termin otkaže unutar 12 sati prije, plaća se pola termina.
-              Za nedolazak i nejavljanje termin se plaća u cijelosti.
+              Kašnjenje do 10 minuta je u redu. Nakon toga, ako raspored ne
+              dopušta, termin nažalost neću moći odraditi.
             </p>
+            <ul class="faq__tiers">
+              <li><span>Otkazivanje više od 24 sata prije</span><strong>besplatno</strong></li>
+              <li><span>Otkazivanje 12 – 24 sata prije</span><strong>pola termina</strong></li>
+              <li><span>Manje od 12 sati prije ili nedolazak</span><strong>cijeli termin</strong></li>
+            </ul>
           </details>
           <details class="reveal">
             <summary>Što ako želim veliku promjenu boje?</summary>
@@ -494,26 +540,29 @@
           </details>
           <details class="reveal">
             <summary>Koje proizvode koristite?</summary>
-            <p>U salonu radimo s profesionalnim brendovima Medavita i milk_shake, a proizvode biramo prema potrebama tvoje kose.</p>
+            <p>Radim s profesionalnim brendovima Medavita i milk_shake, a proizvode biram prema potrebama tvoje kose.</p>
           </details>
           <details class="reveal">
             <summary>Mogu li dobiti preporuku za kućnu njegu?</summary>
-            <p>Naravno. Nakon tretmana možemo ti preporučiti proizvode koji odgovaraju tvojoj kosi i pomoći da rezultat iz salona što duže traje.</p>
+            <p>Naravno. Nakon tretmana mogu ti preporučiti proizvode koji odgovaraju tvojoj kosi i pomoći da rezultat iz salona što duže traje.</p>
           </details>
           <details class="reveal">
-            <summary>Imate li parking?</summary>
-            <p>Informacije o lokaciji i kako doći pronaći ćeš u rubrici <a href="#kontakt">Kontakt</a>. Ulaz je iz Badalićeve, pored kafića i kozmetičkog salona Luma.</p>
+            <summary>Što su babylights, face framing i botox za kosu?</summary>
+            <p><strong>Babylights</strong> su vrlo tanki, nježni pramenovi za suptilno, prirodno posvjetljivanje. <strong>Face framing</strong> je posvjetljivanje pramenova oko lica koje osvježi ten. <strong>Botox za kosu</strong> je dubinski regenerirajući tretman koji kosu ispunjava, zaglađuje i daje joj sjaj – nema veze s pravim botoxom.</p>
+          </details>
+          <details class="reveal">
+            <summary>Gdje je ulaz i gdje parkirati?</summary>
+            <p>Ulaz je iz Badalićeve ulice, pored kafića i kozmetičkog salona Luma. Za parking u blizini najlakše je pitati prilikom rezervacije – rado ću ti preporučiti gdje.</p>
           </details>
         </div>
-        <p class="faq__more reveal">Imaš još pitanja? Slobodno nam se javi - rado ćemo pomoći.</p>
+        <p class="faq__more reveal">Imaš još pitanja? Slobodno mi se javi – rado ću pomoći.</p>
         </div>
       </section>
 
       <section class="visit" id="kontakt">
         <div class="wrap visit__grid">
         <div class="visit__info reveal">
-          <p class="eyebrow">Kontakt</p>
-          <h2>Kako do nas</h2>
+          <h2>Kako do salona</h2>
           <p>
             Salon se nalazi na Trešnjevci. Ulaz je iz Badalićeve ulice, pored
             kafića i kozmetičkog salona Luma.
@@ -533,13 +582,13 @@
             </li>
             <li>
               <strong>Radno vrijeme</strong>
-              Pon - pet: po dogovoru<br />
+              Pon – pet: po dogovoru<br />
               Sub: po dogovoru<br />
               Ned: zatvoreno
             </li>
           </ul>
           <div class="visit__cta">
-            <a class="btn btn--gold" href="https://wa.me/385919474951" target="_blank" rel="noopener noreferrer">Rezerviraj termin</a>
+            <a class="btn btn--gold" href="https://wa.me/385919474951?text=Bok%21%20%C5%BDelim%20rezervirati%20termin." target="_blank" rel="noopener noreferrer"><svg class="btn__icon" width="16" height="16" aria-hidden="true"><use href="#i-wa"></use></svg>Rezerviraj na WhatsAppu</a>
             <a class="btn btn--ghost" href="tel:+385919474951">Nazovi</a>
           </div>
         </div>
@@ -577,7 +626,7 @@
             <div class="footer__socials">
               <a
                 class="footer__social"
-                href="https://wa.me/385919474951"
+                href="https://wa.me/385919474951?text=Bok%21%20%C5%BDelim%20rezervirati%20termin."
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="WhatsApp: 091 947 4951"
@@ -661,11 +710,25 @@
       </div>
     </footer>
 
+    <!-- Hero preview switcher: ukloniti prije objave -->
+    <div class="hero-switch" role="group" aria-label="Verzija naslovnice">
+      <span class="hero-switch__label">Hero</span>
+      <button type="button" data-set-hero="a" aria-pressed="false" title="Trenutna stranica">A</button>
+      <button type="button" data-set-hero="b" aria-pressed="true" title="Nova naslovnica s radovima">B</button>
+    </div>
+
     <dialog class="lightbox" id="lightbox" aria-label="Povećana fotografija">
-      <button class="lightbox__close" type="button" aria-label="Zatvori">Zatvori</button>
+      <button class="lightbox__close" type="button">Zatvori</button>
+      <p class="lightbox__count" aria-live="polite"></p>
       <img alt="" />
+      <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Prethodna fotografija">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5" /></svg>
+      </button>
+      <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Sljedeća fotografija">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5" /></svg>
+      </button>
     </dialog>
 
-    <script src="js/app.js?v=perf6"></script>
+    <script src="js/app.js?v=ab1"></script>
   </body>
 </html>
